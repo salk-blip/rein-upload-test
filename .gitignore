@@ -1,0 +1,12 @@
+node_modules/
+.deps/
+.npm-cache/
+.venv/
+.env
+data/
+__pycache__/
+*.pyc
+experiment-results*.json
+.harness/
+.idea/
+dist/
